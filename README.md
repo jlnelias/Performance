@@ -23,10 +23,14 @@ Départ : 01/11/2026 12h02 TU (coup de canon commun, Saint-Malo) — arrivée : 
 
 ### Sorties prêtes à l'emploi
 
+- `rapport_route_du_rhum.pdf` — **rapport complet (7 pages)** : synthèse, méthodologie, classement O50,
+  moyennes glissantes, records Edenred, % polaire par allure et par jour, carte
+- `rapport_route_du_rhum.html` — même rapport, HTML autonome (images et replay animé intégrés)
 - `ocean_fifty_traces.png` — carte statique
 - `ocean_fifty_replay.gif` — replay animé horodaté (01/11 12h02 TU → 16/11)
 - `carte_ocean_fifty.html` — carte interactive à ouvrir dans un navigateur
   (fond de carte OpenStreetMap chargé en ligne) ; peut être publiée via GitHub Pages
+- `gen_rapport.py` — régénère le rapport (HTML + PDF) ; nécessite `reportlab` et `pillow`
 
 ## Données à fournir
 
@@ -47,7 +51,7 @@ python3 o50_map.py           # carte ASCII des traces O50
 ```
 
 Python 3.12+. Les scripts d'analyse utilisent uniquement la bibliothèque standard ;
-les cartes PNG/GIF nécessitent en plus `matplotlib` et `pillow` :
+les cartes PNG/GIF nécessitent en plus `matplotlib` et `pillow`, le rapport `reportlab` :
 
 ```bash
 pip install matplotlib pillow
